@@ -3,7 +3,7 @@
  ## 決定事項
 
 Ubuntu 16 系列サーバ
-筐体は15年度仕様 ブランチ `master`に記載  `lshw.txt`　 335cc88646c39452af1fd87a827ae5478c513536
+筐体は15年度仕様 ブランチ `master`に記載  `lshw.txt` 
 
 nodeJSによる構築
 定時作業のcron
